@@ -1,9 +1,4 @@
-for i in range(5,0,-1):
-    for j in range(5,i-1,-1):
-        print(j, end="")
-    print()
-5
-54
-543
-5432
-54321
+a=int(10)
+b=str(20)
+print(type(a))
+print(type(b))
