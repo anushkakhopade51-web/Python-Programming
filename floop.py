@@ -12,10 +12,10 @@
 #Count=6
 #Count=7
 #Count=8
-#Count=9
-# Count=10
-# for i in range(1,11):
-#  print(Count,"*",i,"=",Count*i)
+# Count=9
+Count=10
+for i in range(1,11):
+ print(Count,"*",i,"=",Count*i)
 # Break
 # list=range(8)
 # for i in list:

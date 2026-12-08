@@ -17,7 +17,7 @@ class Father(Grandfather):
 class Son(Father):
     s_name=None
     def s_details(self, s_name):
-        super().f_details("Sonal")
+        super().f_details("ramesh")
         self.s_name = s_name
         print("My Name is:",self.s_name,self.f_name,self.Last_name)
 
@@ -26,5 +26,5 @@ obj.s_details("Sakshi")
 
 # Grandfather Name: Mahesh
 # Grandfather Last Name: Patil
-# Father Name: Sonal
-# My Name is: Sakshi Sonal Patil
+# Father Name: ramesh
+# My Name is: Sakshi ramesh Patil
