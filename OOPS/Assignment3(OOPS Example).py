@@ -21,7 +21,7 @@
 #     Car_model = "X5"
 
 #     def car_details(self):
-#         self.Car_name = "Audi"
+#         self.Car_name = "Audi" 
 #         self.Car_model = "A6"
 #         car_color = "Black"
 #         car_price = 50000
@@ -212,19 +212,19 @@
 # customer=Customer()
 # customer.customer_details()
 
-class Orders:
-    order_id=101
-    order_date="24/11/26"
+# class Orders:
+#     order_id=101
+#     order_date="24/11/26"
 
-    def order_details(self):
-        self.order_id
-        self.order_date
-        order_status="Shipped"
-        amount=1425
-        print(self.order_id)
-        print(self.order_date)
-        print(order_status)
-        print(amount)
+#     def order_details(self):
+#         self.order_id
+#         self.order_date
+#         order_status="Shipped"
+#         amount=1425
+#         print(self.order_id)
+#         print(self.order_date)
+#         print(order_status)
+#         print(amount)
 
-order=Orders()
-order.order_details()
+# order=Orders()
+# order.order_details()

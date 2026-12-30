@@ -1,0 +1,50 @@
+# try: 
+#   a=10
+#   b=0
+#   print(a/b)
+# except:
+#     print("Something Went Wrong")
+# print("Program Continues")
+
+# try:
+#     a=10
+#     b=2
+#     print(a/b)
+# except:
+#     print("Error Occured")
+# else:
+#     print("No Error")
+# finally:
+#     print("Program Completed")    
+
+# Types Of Exception Handling
+
+# 1. ZeroDivisionError
+
+# a=10
+# b=0
+# print(a/b)
+
+# 2. TypeError
+# print("Hello"+10)
+
+# 3. ValueError
+# int("Hello")
+
+# 4. NameError
+# print(name)
+
+# 5.UnboundLocalError
+# a=10
+
+# def print():
+#     print(a)
+#     a=20
+
+# print()  
+
+# 6. SyntaxError
+# if 10<5
+# print("Hello")
+
+
